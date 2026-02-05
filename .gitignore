@@ -1,0 +1,60 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# 模型文件（通常很大，不应该上传）
+*.bin
+*.pth
+*.safetensors
+checkpoint*/
+model*/
+*.h5
+*.index
+*.data-*
+
+# 日志和缓存
+logs/
+*.log
+.cache/
+.mypy_cache/
+.pytest_cache/
+
+# 环境配置
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 特定忽略 chatglm2/api_server/__pycache__
+chatglm2/api_server/__pycache__/
